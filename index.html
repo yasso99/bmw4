@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <link rel="icon" type="img" href="img/BMW_logo_(gray).svg.png">
+    <title>BMW</title>
+    <style>
+      @media (max-width: 1400px) {
+    body {
+       margin: 0;
+    }
+    .header {
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 10px;
+    }
+    .logo {
+        width:80px;
+    }
+    .header-links a {
+         color: black;
+         padding: 5px 25px;
+         text-decoration: none;
+         border-radius: 15px;
+    }
+    .header-links a:hover {
+        background-color: rgb(87, 87, 255);
+        color: rgb(137, 137, 255);
+
+    }
+    .v {
+        border-left: 3px solid;
+        position: absolute;
+        left: 8%;
+        height: 85px;
+    }
+    .header-links-hod{
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        right: 25%;
+        left: 9%;
+        top: 2%;
+    }
+      .img-container {
+         height: 530px;
+        position: absolute;
+        right: 1px;
+        top: 95px;
+        border-radius: 28px 28px 28px 28px;
+      }
+
+.hero-container {
+  display: flex;             /* بيخلي النص والصورة جنب بعض */
+  align-items: center;       /* بيخلي النص في نص الصفحة بالظبط (رأسياً) */
+  height: 80vh;              /* طول مناسب للجزء ده */
+  width: 100%;
+  padding-left: 5%;          /* عشان الكلام ميبقاش لازق في طرف الشاشة */
+}
+
+.text-side {
+  flex: 1;                   /* بياخد نص المساحة اللي على الشمال */
+  z-index: 2;
+}
+
+.text-side h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.image-side {
+  flex: 1.2;                 /* بياخد مساحة أكبر شوية للصورة */
+  position: relative;        /* ضروري عشان الـ overlay يظبط جواه */
+  height: 100%;
+}
+.bluly-con {
+  color: blue;
+}
+
+.container {
+      max-width: 400px;
+      font-size: 50px;
+      font-weight: bold;
+      line-height: 1.0;
+      display: block;
+      position: relative;
+      left: 85px;
+      margin-top: 60px;
+
+}
+.intro-container {
+  max-width: 450px;
+  font-size: 25px;
+  position: relative;
+  left: 65px;
+  margin-top: 45px;
+}
+
+.php {
+  background-color: blue;
+  border-radius:  15px 15px 15px 15px ;
+  color:blanchedalmond;
+  border: none;
+  outline: none;
+  font-size: 22px;
+  position: relative;
+  left: 50px;
+  margin-top: 2px;
+}
+
+.my-input {
+  position: relative;
+  left: 85px;
+  font-size: 20px;
+  color:black;
+  border-radius:  15px 15px 15px 15px ;
+  background-color: #f4f4f4;
+  margin-top: 65px;
+
+}
+}
+</style>
+</head>
+
+
+<!--                                 HTML                                -->
+
+
+
+
+
+<body>
+
+    <div class="v"></div>
+    <div class="header">
+        <img class="logo" src="img/BMW_logo_(gray).svg.png"/>
+        <div class="header-links">
+        <a href="./about.html" >CARS</a>
+        <a href="./contact.html" >MOTOBIKE</a>
+        <a href="#">ENGINE</a>
+    </div>
+</div>
+</div>
+<div>
+    <h2 class="header-links-hod">Bayerische Motoren Werke</h2>
+</div>
+
+<div>
+<img class="img-container" src="img/file_0000000081a071f48505f9374627e622 (1).png">
+</div>
+
+
+<div class="hero-section">
+  <div class="overlay"></div>
+</div>
+
+
+<!--الكلمه الكبيره-->
+
+
+<div>
+<h1 class="container">HELLO TO THE WORLD OF <div class="bluly-con">BMW</div></h1>
+</div>
+
+<!--الكلمه اللي تحت الكلمه الكبيره-->
+
+<div class="intro-container">
+    <p>Discover the power,luxury,and elegance of our cars,motorcycles and Engines</p>
+</div>
+
+
+<!--search button-->
+
+<div class="landing-page-search">
+<input type="email" placeholder="SEARCH FOR CARS.." class="my-input">
+<button class="php">search</button>
+</div>
+
+
+
+</body>
